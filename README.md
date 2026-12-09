@@ -1,24 +1,63 @@
   ![image alt](https://github.com/DeathOfAUnicorn/meowmeow/blob/main/a76482bf30d0121360d06e0b2cc89e37.jpg?raw=true)
+
+  
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 ! I'm not great at typing so please bear with me though this whole thing ^^'!
+
+
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 Introduction:
 
+
 Hai my name is Alfie, you can also call me Unicorn or Alfedo. I am 20 years old (birthday is the 29th of September). I can be a pretty talkative and friendly person most of the time but there are also times I like to just be quiet and do my own thing. I never mind if you want to come up and sit and talk to me just know sometimes, I may just say I'm not in the mood for talking. I'm struggling with identity so you may see things about me change kind of often. I have had issues in the past that I am not proud of, but I have changed a lot and am working on the rest. I have a really hard time reading signals so if I do something you don't like please tell me. I have the really bad habit of doing dumb stuff because I think the people around me think it is funny. I also am really trying to stop making myself look more dumb or airheaded for laughs. I do not mean to deceive anyone on who I am I just struggle bad with identity. I can be slow and not the brightest though so if that something that annoys you we probably won't make good friends.
+
+
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 .
+
+
 DNIs (doing any of these things will get you imeddiatly blocked):
 
 
@@ -45,14 +84,24 @@ People who steal or copy any form of art.
 
 I do not have any interest in flirting, joking or not
 
-.
-.
 
 .
-.
+
 
 .
+
+
 .
+
+
+.
+
+
+.
+
+
+.
+
 
 Can we be friends?:
 
