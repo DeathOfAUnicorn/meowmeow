@@ -37,10 +37,11 @@
 Introduction:
 
 
+
+
 Hai my name is Alfie, you can also call me Unicorn or Alfedo. I am 20 years old (birthday is the 29th of September). I can be a pretty talkative and friendly person most of the time but there are also times I like to just be quiet and do my own thing. I never mind if you want to come up and sit and talk to me just know sometimes, I may just say I'm not in the mood for talking. I'm struggling with identity so you may see things about me change kind of often. I have had issues in the past that I am not proud of, but I have changed a lot and am working on the rest. I have a really hard time reading signals so if I do something you don't like please tell me. I have the really bad habit of doing dumb stuff because I think the people around me think it is funny. I also am really trying to stop making myself look more dumb or airheaded for laughs. I do not mean to deceive anyone on who I am I just struggle bad with identity. I can be slow and not the brightest though so if that something that annoys you we probably won't make good friends.
 
 
-.
 
 
 .
@@ -56,6 +57,11 @@ Hai my name is Alfie, you can also call me Unicorn or Alfedo. I am 20 years old 
 
 
 .
+
+
+.
+
+
 
 
 DNIs (doing any of these things will get you imeddiatly blocked):
@@ -85,7 +91,6 @@ People who steal or copy any form of art.
 I do not have any interest in flirting, joking or not
 
 
-.
 
 
 .
@@ -101,6 +106,11 @@ I do not have any interest in flirting, joking or not
 
 
 .
+
+
+.
+
+
 
 
 Can we be friends?:
@@ -136,14 +146,79 @@ I can be very talkative and want to play games a lot, but I also have times wher
 .
 
 
-Media I like:
+
+
+Shows and Movies I love:
 
 
 
 
-Kamisama Kiss, F
+I love almost anything that is holiday, romance or horror related. 
+
+Kamisama Kiss, Fruit Basket, Chobits, Soul Eater, Full Metal Alchemist, TMNT, Harry Potter, Bobs Burgers, American Dad, Criminal minds, Frozen, Frozen 2, Winnie the Poo, Hunchback of Notre Dome, Goosebumps, Bluey, Marvel, MLP (all generations), Tangled, Beauty and the Beast (animated and live action), Monsters x Aliens (2009), EddsWorld, Rocky Horror Picture Show, Everything Everywhere and All at Once, Rupaul's Drag Race, My bloody Valentine, The Conguring movies, and much much more.
+
+
+.
+
+
+.
+
+
+.
+
+
+.
+
+
+.
+
+
+.
 
 
 
+
+Games: 
+
+
+
+
+Endacopia, Marvel Rivals, Monster x Moderator, Cookie Kingdom, Paladins, Chainsaw Cheerleader, Pony Town, Among the Sleep, Franbow, FNAF, Undertale and Minecraft
+
+
+
+
+
+.
+
+
+.
+
+
+.
+
+
+.
+
+
+.
+
+
+.
+
+
+
+
+Music Artist:
+
+
+
+
+Lana Del Ray, The Black Recorder, Counting Crows, Fleetwood Mac, Steve Nicks, Elvis Presily, Meat Loaf, Mazzy Star, The Smiths, Antihoney, Temachii, Bleachers, Laufey, Tori Amos, Damien Rice, Placebo, Phoebe Bridges, Ethel Cain, Princess Chelsea, Faye Webester, David Bowie, Air, Angels and Airwaves, Cocteau Twins, The Sundays, The Cranberries, Packiton, Pet Shop Boys, Depeche Mode, Ha Vay, T.H.C, Sara McLachlan, Peter Gabriel, Blood Orange, and The 1975.
+
+
+
+
+! Will add more !
 
 
